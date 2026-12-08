@@ -72,7 +72,10 @@ Led development of the web site's order processing system. Managed a team of fou
 
 ## Skills
 
-Python, Flask, SQL, XML and web services, Linux, AWS, Kubernetes, data pipelines, AI-assisted development.
+Languages: python, c, c++, javascript, typescript, java, scala
+Frameworks: flask, django, react, angular
+Data: mysql, postgresql, DynamoDB, S3, RabbitMQ, Redis, Kafka
+Cloud: AWS, Google Cloud, Azure
 
 ## Education
 
