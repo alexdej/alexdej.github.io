@@ -15,9 +15,9 @@ But I used to have a [real job](/resume.html).
 : A reference site for 100 years of crosswords, built around the connections between puzzles.
 
 [Every Puzzle Project](https://everypuzzleproject.org/)
-: Bringing old crosswords back from paper and page scans. Read the [blog](https://blitz.xwordapp.com/blog/).
+: Bringing old crosswords back from paper and page scans. Read the [blog](https://everypuzzleproject.org/blog/).
 
-[The xd Crossword Corpus](https://centuryarcade.org/xdcorpus/)
+[The xd Crossword Corpus](https://centuryarcade.org/xd/)
 : The world's largest collection of published crosswords, which I maintain with [Saul Pwanson](https://saul.pw/) at [Century Arcade](https://centuryarcade.org/).
 
 [puz.py](https://github.com/alexdej/puzpy)
