@@ -1,6 +1,6 @@
 ---
 title: Resume | Alex DeJarnatt
-description: Resume of Alex DeJarnatt, an independent software developer previously at HQ Trivia, Vine, Google, Microsoft and drugstore.com.
+description: Resume of Alex DeJarnatt, a software developer who preserves and indexes crosswords, previously an engineering leader at HQ Trivia, Vine, Google, Microsoft and drugstore.com.
 ---
 
 [Alex DeJarnatt](/)
@@ -18,15 +18,19 @@ Newport, RI · [Email](https://www.linkedin.com/in/alexdejarnatt){: .email} · [
 
 ### Independent software developer
 
-*February 2026 to present*
+*February 2026 to present* · Newport, RI
 
-Indexing and archiving the world's crosswords at the [Every Puzzle Project](https://everypuzzleproject.org/) and [xd Crossword Corpus](https://centuryarcade.org/xd/). Builder of [The Cross(word) Reference](https://crosswordreference.com). Author of [puz.py](https://github.com/alexdej/puzpy) and [hodoku-py](https://github.com/alexdej/hodoku-py).
+Founder of the [Every Puzzle Project](https://everypuzzleproject.org/), a volunteer effort to preserve crosswords that survive only on paper or as page scans. Built its pipeline, from page scan through OCR and volunteer review to a plain-text file linked to its source, and published its first complete series: 531 puzzles from *Judge* magazine, 1924–1939.
+
+Maintainer, with Saul Pwanson, of the [xd Crossword Corpus](https://centuryarcade.org/xd/), a research archive of more than 180,000 published crosswords from 1913 to today, with written policies for preservation, access and governance.
+
+Builder of [The Cross(word) Reference](https://crosswordreference.com), a search and browsing site over the corpus (Python, Flask, DuckDB). Author of [puz.py](https://github.com/alexdej/puzpy), since 2009, and [hodoku-py](https://github.com/alexdej/hodoku-py). Development and transcription use AI coding tools, with a person checking every puzzle against the page.
 
 ### Career break
 
 *February 2020 to February 2026*
 
-Time with my kids and hobbies, a sabbatical year in Oslo (2024-25).
+Time with my kids and hobbies, and a sabbatical year in Oslo (2024–25).
 
 ### Intermedia Labs (HQ Trivia)
 
@@ -34,34 +38,41 @@ Time with my kids and hobbies, a sabbatical year in Oslo (2024-25).
 
 Returned as HQ Trivia grew past one million concurrent viewers. Instrumented the platform, scaled the app backend, and rebuilt video delivery for AWS multi-region and edge caching.
 
-*Director of Engineering*, April 2016 to June 2017
+*Director of Engineering*, April 2016 to June 2017 · New York, NY
 
-Built HQ, a platform for real-time interactive video. HQ Trivia launched on it in summer 2017 and became the company's primary focus.
+Built and launched HQ, a platform for real-time interactive video broadcast. HQ Trivia launched on it in summer 2017 and became the company's primary focus.
 
 ### Vine (Twitter)
 
-*Director of Engineering*, December 2012 to April 2016
+*Staff Engineer, Engineering Manager*, December 2012 to April 2016 · New York, NY
 
-First full-time backend engineer for the Vine app at Twitter. Led backend development and operations from launch through the first years of rapid growth.
+First full-time backend engineer for the Vine app at Twitter, later Director of Engineering. Grew the backend team from 1 to 12 engineers. Led API and web site development, operations and data pipelines as Vine went from hundreds of beta users to millions after launch.
 
 ### Google
 
-*Senior Software Engineer*, January 2012 to December 2012
+*Senior Software Engineer*, January 2012 to December 2012 · New York, NY
 
-Data pipelines and front-end features on the Google Finance team in New York.
+Data pipelines and front-end features on the Google Finance team.
 
 ### Microsoft
 
-*Principal Software Design Engineer*, October 2000 to November 2011
+*Principal Software Design Engineer*, August 2007 to November 2011 · Remote and Shanghai
 
-Six years in Redmond, five remote including a short stint in Shanghai. Led teams building xml web service features for .NET Framework, Visual Studio, and Windows.
+Tech lead for XML web services features in Silverlight, then developer experience lead for service orchestration features in Azure. Spent five months embedded with a team in Shanghai, coaching its leads and managers. Editorial reviewer for the .NET documentation project.
+
+*Lead Software Design Engineer*, October 2000 to August 2007 · Redmond, WA, then remote
+
+Led a team of four engineers building XML web services features for .NET Framework, Visual Studio .NET and Windows, focused on developer experience and WSDL.
 
 ### drugstore.com
 
 *Lead Software Design Engineer*, July 1999 to October 2000
 
-Worked on the web site and led development of the order processing system.
+Led development of the web site's order processing system. Managed a team of four engineers.
 
+## Skills
+
+Python, Flask, SQL, XML and web services, Linux, AWS, Kubernetes, data pipelines, AI-assisted development.
 
 ## Education
 

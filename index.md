@@ -1,13 +1,13 @@
 ---
 title: Alex DeJarnatt
-description: Alex DeJarnatt is an independent software developer who builds crossword data and tools, including The Cross Reference, puz.py and the Every Puzzle Project.
+description: Alex DeJarnatt is a software developer who preserves and indexes crosswords, including The Cross Reference, puz.py and the Every Puzzle Project.
 squares: true
 ---
 
 # Alex DeJarnatt
 
-I'm an independent software developer based in Newport, RI. These days you can find me messing around online with crosswords and other puzzles.
-But I used to have a [real job](/resume.html).
+I'm a software developer based in Newport, RI. I work on preserving and indexing the world's crosswords, so that a century of puzzles can be searched and studied.
+Before that I spent twenty years building software and leading engineering teams at Microsoft, Google, Vine and HQ Trivia: here's my [resume](/resume.html).
 
 ## Crosswords
 
