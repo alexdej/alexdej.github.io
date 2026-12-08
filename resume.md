@@ -24,7 +24,7 @@ Founder of the [Every Puzzle Project](https://everypuzzleproject.org/), a volunt
 
 Maintainer, with Saul Pwanson, of the [xd Crossword Corpus](https://centuryarcade.org/xd/), a research archive of more than 180,000 published crosswords from 1913 to today, with written policies for preservation, access and governance.
 
-Builder of [The Cross(word) Reference](https://crosswordreference.com), a search and browsing site over the corpus (Python, Flask, DuckDB). Author of [puz.py](https://github.com/alexdej/puzpy), since 2009, and [hodoku-py](https://github.com/alexdej/hodoku-py). Development and transcription use AI coding tools, with a person checking every puzzle against the page.
+Builder of [The Cross(word) Reference](https://crosswordreference.com), a search and browsing site over the corpus (Python, Flask, DuckDB). Author of [puz.py](https://github.com/alexdej/puzpy), since 2009, and [hodoku-py](https://github.com/alexdej/hodoku-py). Built and run with AI coding tools.
 
 ### Career break
 
