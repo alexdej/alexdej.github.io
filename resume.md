@@ -36,7 +36,7 @@ Time with my kids and hobbies, and a sabbatical year in Oslo (2024–25).
 
 *Contractor*, October 2017 to February 2020
 
-Returned as HQ Trivia grew past one million concurrent viewers. Instrumented the platform, scaled the app backend, and rebuilt video delivery for AWS multi-region and edge caching.
+Returned as HQ Trivia grew past one million concurrent viewers. Instrumented the platform, helped scale the app backend, and rebuilt video delivery for edge caching and AWS multi-region support.
 
 *Director of Engineering*, April 2016 to June 2017 · New York, NY
 
@@ -44,9 +44,9 @@ Built and launched HQ, a platform for real-time interactive video broadcast. HQ 
 
 ### Vine (Twitter)
 
-*Staff Engineer, Engineering Manager*, December 2012 to April 2016 · New York, NY
+*Staff Engineering Manager*, December 2012 to April 2016 · New York, NY
 
-First full-time backend engineer for the Vine app at Twitter, later Director of Engineering. Grew the backend team from 1 to 12 engineers. Led API and web site development, operations and data pipelines as Vine went from hundreds of beta users to millions after launch.
+First full-time backend engineer for the Vine app at Twitter, later Engineering Manager. Grew the backend team from 1 to 12 engineers. Led API and web site development, operations, and data pipelines as Vine went from hundreds of beta users to millions after launch.
 
 ### Google
 
@@ -58,7 +58,7 @@ Data pipelines and front-end features on the Google Finance team.
 
 *Principal Software Design Engineer*, August 2007 to November 2011 · Remote and Shanghai
 
-Tech lead for XML web services features in Silverlight, then developer experience lead for service orchestration features in Azure. Spent five months embedded with a team in Shanghai, coaching its leads and managers. Editorial reviewer for the .NET documentation project.
+Tech lead for XML web services features in Silverlight, then developer experience lead for service orchestration features in Azure. Spent five months embedded with a team in Shanghai, coaching its leads and managers. An editorial reviewer for the .NET protocol documentation project.
 
 *Lead Software Design Engineer*, October 2000 to August 2007 · Redmond, WA, then remote
 
