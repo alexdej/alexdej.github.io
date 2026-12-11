@@ -76,6 +76,10 @@ Led development of the web site's order processing system. Managed a team of fou
 
 [hodoku-py](https://github.com/alexdej/hodoku-py) (2026): Python port of the HoDoKu sudoku rating engine, with [100% parity](https://alexdej.com/hodoku-py/parity/) against the Java original across thousands of test cases. An experiment in using AI for a large-scale migration.
 
+[xword-dl](https://github.com/thisisparker/xword-dl) (2026): Contributor to the command-line tool for downloading crosswords from online solvers as .puz files.
+
+[pytest-clang-tidy](https://github.com/alexdej/pytest-clang-tidy), [pytest-cppcheck](https://github.com/alexdej/pytest-cppcheck) and [pytest-cpplint](https://github.com/alexdej/pytest-cpplint) (2026): pytest plugins that run static analysis on the C and C++ sources of Python extensions.
+
 ## Skills
 
 Languages: python, c, c++, javascript, typescript, java, scala\\
