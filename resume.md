@@ -74,10 +74,10 @@ Led development of the web site's order processing system. Managed a team of fou
 
 ## Skills
 
-Languages: python, c, c++, javascript, typescript, java, scala
-Frameworks: flask, django, react, angular
-Data: mysql, postgresql, DynamoDB, S3, RabbitMQ, Redis, Kafka
-Cloud: AWS, Google Cloud, Azure
+Languages: python, c, c++, javascript, typescript, java, scala  
+Frameworks: flask, django, react, angular  
+Data: mysql, postgresql, DynamoDB, S3, RabbitMQ, Redis, Kafka  
+Cloud: AWS, Google Cloud, Azure  
 AI/LLM: Claude Code, Anthropic API, Gemini, various self-hosted models
 
 ## Education
