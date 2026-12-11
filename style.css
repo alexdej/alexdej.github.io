@@ -94,5 +94,6 @@ p:has(> em:first-child) { margin-bottom: .1rem; }
   .print-contact { display: block; }
   h2 { margin: 1rem 0 .35rem; break-after: avoid; }
   h3 { margin-top: .7rem; break-after: avoid; }
+  p:has(> em:first-child) { break-after: avoid; }
   p { margin-bottom: .35rem; }
 }
