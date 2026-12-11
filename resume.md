@@ -20,11 +20,13 @@ Newport, RI · [Email](https://www.linkedin.com/in/alexdejarnatt){: .email} · [
 
 *February 2026 to present* · Newport, RI
 
-Founder of the [Every Puzzle Project](https://everypuzzleproject.org/), a project to preserve crosswords that survive only on paper or as page scans. Built its pipeline, from page scan through OCR and automated checking to a plain-text file linked to its source, and published its first complete series: 531 puzzles from *Judge* magazine, 1924–1939.
+Founded the [Every Puzzle Project](https://everypuzzleproject.org/), a project to preserve crosswords that survive only on paper or as page scans. Built its pipeline, from page scan through OCR and automated checking to a plain-text file linked to its source, and published its first complete series: 531 puzzles from *Judge* magazine, 1924–1939.
 
-Maintainer, with Saul Pwanson, of the [xd Crossword Corpus](https://centuryarcade.org/xd/), a research archive of more than 180,000 published crosswords from 1913 to today, with written policies for preservation, access and governance. Coordinate its volunteer contributors and lead changes to the xd format specification with the projects that depend on it.
+Maintainer, with Saul Pwanson, of the [xd Crossword Corpus](https://centuryarcade.org/xd/), a research archive of more than 180,000 published crosswords from 1913 to today, with written policies for preservation, access and governance; and the [xd File Format](https://github.com/century-arcade/xdformat), a future-proof archival format for crosswords. I coordinate both projects' volunteer contributors and lead changes to the xd format specification with the projects that depend on it.
 
-Builder of [The Cross(word) Reference](https://crosswordreference.com), a search and browsing site over the corpus (Python, Flask, DuckDB). Author of [puz.py](https://github.com/alexdej/puzpy), since 2009, and [hodoku-py](https://github.com/alexdej/hodoku-py). Built and run with AI coding tools.
+Built [The Cross(word) Reference](https://crosswordreference.com), a comprehensive search and browsing site over the xd corpus (Python, Flask, DuckDB, deployed on AWS).
+
+As an experiment in using AI to do a large-scale migration, I ported the HoDoKu sudoku rating system to Python at [hodoku.py](https://github.com/alexdej/hodoku-py). The Python version matches Java with [100% parity](https://alexdej.com/hodoku-py/parity/) across thousands of test cases.
 
 ### Career break
 
@@ -52,15 +54,15 @@ First full-time backend engineer for the Vine app at Twitter, later Engineering 
 
 *Senior Software Engineer*, January 2012 to December 2012 · New York, NY
 
-Data pipelines and front-end features on the Google Finance team.
+Data pipelines and front-end features on the Google Finance team, and collaboration with the Knowledge Graph team for finance.
 
 ### Microsoft
 
-*Principal Software Design Engineer*, August 2007 to November 2011 · Remote and Shanghai
+*Principal Software Design Engineer*, August 2008 to November 2011 · Remote and Shanghai
 
 Tech lead for XML web services features in Silverlight, then developer experience lead for service orchestration features in Azure. Spent five months embedded with a team in Shanghai, coaching its leads and managers. An editorial reviewer for the .NET protocol documentation project.
 
-*Lead Software Design Engineer*, October 2000 to August 2007 · Redmond, WA, then remote
+*Lead Software Design Engineer*, October 2000 to August 2008 · Redmond, WA, then remote
 
 Led a team of four engineers building XML web services features for .NET Framework, Visual Studio .NET and Windows, focused on developer experience and WSDL.
 
@@ -76,6 +78,7 @@ Languages: python, c, c++, javascript, typescript, java, scala
 Frameworks: flask, django, react, angular
 Data: mysql, postgresql, DynamoDB, S3, RabbitMQ, Redis, Kafka
 Cloud: AWS, Google Cloud, Azure
+AI/LLM: Claude Code, Anthropic API, Gemini, various self-hosted models
 
 ## Education
 
