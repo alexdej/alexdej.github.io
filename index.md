@@ -17,8 +17,8 @@ Before that I spent twenty years building software and leading engineering teams
 [Every Puzzle Project](https://everypuzzleproject.org/)
 : Bringing old crosswords back from paper and page scans. Read the [blog](https://everypuzzleproject.org/blog/).
 
-[The xd Crossword Corpus](https://centuryarcade.org/xd/)
-: The world's largest collection of published crosswords, which I maintain with [Saul Pwanson](https://saul.pw/) at [Century Arcade](https://centuryarcade.org/).
+[The xd Crossword Corpus](https://century-arcade.org/xd/)
+: The world's largest collection of published crosswords, which I maintain with [Saul Pwanson](https://saul.pw/) at [Century Arcade](https://century-arcade.org/).
 
 [puz.py](https://github.com/alexdej/puzpy)
 : Since 2009, a Python library for reading and writing Across Lite .puz files.

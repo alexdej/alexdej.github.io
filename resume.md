@@ -22,7 +22,7 @@ Newport, RI · [Email](https://www.linkedin.com/in/alexdejarnatt){: .email} · [
 
 Founded the [Every Puzzle Project](https://everypuzzleproject.org/), a project to preserve crosswords that survive only on paper or as page scans. Built its pipeline, from page scan through OCR and automated checking to a plain-text file linked to its source, and published its first complete series: 531 puzzles from *Judge* magazine, 1924–1939.
 
-Maintainer, with Saul Pwanson, of the [xd Crossword Corpus](https://centuryarcade.org/xd/), a research archive of more than 180,000 published crosswords from 1913 to today, with written policies for preservation, access and governance; and the [xd File Format](https://github.com/century-arcade/xdformat), a future-proof archival format for crosswords. Coordinate both projects' volunteer contributors and lead changes to the xd format specification with the projects that depend on it.
+Maintainer, with Saul Pwanson, of the [xd Crossword Corpus](https://century-arcade.org/xd/), a research archive of more than 180,000 published crosswords from 1913 to today, with written policies for preservation, access and governance; and the [xd File Format](https://github.com/century-arcade/xdformat), a future-proof archival format for crosswords. Coordinate both projects' volunteer contributors and lead changes to the xd format specification with the projects that depend on it.
 
 Built [The Cross(word) Reference](https://crosswordreference.com), a comprehensive search and browsing site over the xd corpus (Python, Flask, DuckDB, deployed on AWS).
 
